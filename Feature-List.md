@@ -2,7 +2,7 @@
 ###  2. User Authentication & Sign Up (Due 12/04/2022, 2 days)
 Provide ability for users to Sign Up, Sign In, Sign Out, & Demo Sign In
 Not Allow Users ability to purchase tickets or bookmark events if not signed in
-### 3. Events - CRUD (Due 12/07/2022 3 days)
+### 3. Events - CRUD (Due 12/07/2022, 3 days)
 Signed In Users can create their own events with other CRUD operations
 Pre-populated Events will be displayed on webpage
 ### 4. Registration/Tickets - CRUD (Due 12/10/2022, 3 days)
