@@ -1,18 +1,16 @@
-1. Hosting on Render (12/02/2022)
-2. New account creation, login, and guest/demo login (12/04/2022, 2 days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (creating chirps & likes)
-3. Chirps (04/06/2018, 2 days)
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
-4. Likes (04/10/2018, 2 days)
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-5. Dashboard and Profile (04/11/2018, 1 day)
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-6. Search Users (04/12/2018, 1 day)
-Users can search for other users through text to see that user's profile
-7. Production README (04/13/2018, 0.5 days)
+###  1. Hosting on Render (Due 12/02/2022)
+###  2. User Authentication & Sign Up (Due 12/04/2022, 2 days)
+Provide ability for users to Sign Up, Sign In, Sign Out, & Demo Sign In
+Not Allow Users ability to purchase tickets or bookmark events if not signed in
+### 3. Events - CRUD (Due 12/07/2022 3 days)
+Signed In Users can create their own events with other CRUD operations
+Pre-populated Events will be displayed on webpage
+### 4. Registration/Tickets - CRUD (Due 12/10/2022, 3 days)
+Signed In Users will be able to add event tickets to their shopping cart
+Signed In Users will be able to complete ticket purchases and update order
+### 5. Bookmark Events (Due 12/12/2022, 2 days)
+Users will be able to like events and update their likes
+### 6. Categories (Due 12/14/2022, 2 days)
+Events will be assigned a category 
+Category buttons will allow users to filter events based on category
+### 7. Production README (12/15/2022, 1 day)
