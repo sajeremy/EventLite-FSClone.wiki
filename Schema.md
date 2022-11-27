@@ -55,6 +55,8 @@
 | `id`          | bigint    | not null, primary key          |
 | `event_id`    | bigint    | not null, foreign key, indexed |
 | `attendee_id` | bigint    | not null, foreign key, indexed |
+| `capacity`    | integer   | not null                       |
+| `price`       | float     | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
