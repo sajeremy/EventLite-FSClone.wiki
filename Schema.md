@@ -14,7 +14,7 @@
 + `has_many events as: organized_events`
 + `has_many events as: attending_events`
 
-## `Events`
+## `events`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
@@ -32,12 +32,14 @@
 | `updated_at`     | datetime  | not null                       |
 
 + `organizer_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:organizer_id, :id], unique: true`
++ `category_id` references `categories`
++ ticket_id` references `tickets` 
++ index on `[:organizer_id, :ticket_id], unique: true`
 + `belongs_to organizer`
++ `belongs_to category`
 + `belongs_to ticket`
 
-## `Tickets`
+## `tickets`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
@@ -46,7 +48,11 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `Likes`
++ `has_one organizer`
++ `has_many attendees`
+
+
+## `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | bigint    | not null, primary key          |
@@ -55,10 +61,19 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-## `Categories`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | bigint    | not null, primary key |
-| `category`   | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
++ `has_one organizer`
++ `has_many attendees`
++ index on `[:event_id, :user_id], unique: true`
+
+
+## `categories`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | bigint    | not null, primary key          |
+| `category`   | string    | not null                       |
+| `event_id`   | bigint    | not null, foreign key, indexed |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ `has_many events`
++ index on `[:event_id, :category], unique: true`
