@@ -9,7 +9,7 @@
 | `city`            | string    | not null                  |  
 | `state`           | string    | not null                  |  
 | `country`         | string    | not null                  |  
-| `zipcode          | int       | not null                  |  
+| `zipcode`         | int       | not null                  |  
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
