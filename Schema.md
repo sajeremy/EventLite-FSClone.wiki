@@ -3,6 +3,14 @@
 |-------------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  |
+| `street_address`  | string    | not null                  |        
+| `city`            | string    | not null                  |  
+| `state`           | string    | not null                  |  
+| `country`         | string    | not null                  |  
+| `zipcode          | int       | not null                  |  
+| `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -11,6 +19,7 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ zipcode  `length: { maximum: 5}`
 + `has_many events as: organized_events`
 + `has_many events as: attending_events`
 
