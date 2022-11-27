@@ -5,22 +5,22 @@
     users: {
       1: {
         id: 1,
-        first_name: 'Antonio',
-        last_name: 'Thorne',
+        firstName: 'Antonio',
+        lastName: 'Thorne',
         email: "athorne@example.com",
       },
 
       2: {
         id: 2,
-        first_name: 'Elizabeth',
-        last_name: 'Suarez'
+        firstName: 'Elizabeth',
+        lastName: 'Suarez'
         email: "esuarez@example.com",
       },
 
       3: {
         id: 3,
-        first_name: 'Kayode',
-        last_name: 'Simmons'
+        firstName: 'Kayode',
+        lastName: 'Simmons'
         email: "ksimmons@example.com",
       },
     },
@@ -31,77 +31,91 @@
         title: "Salsa Mania Social"
         address: {
           street: "211 W 32nd Street",
-          lat_location: -32.54,
-          lng_location: 45.32
+          latLocation: -32.54,
+          lngLocation: 45.32
           },
         dates: {
-          start_datetime: Sat, 02 Dec 2022 20:00:00.000000000 UTC +00:00,
-          end_datetime:   Sun, 03 Dec 2022 02:00:00.000000000 UTC +00:00,
+          startDatetime: Sat, 02 Dec 2022 20:00:00.000000000 UTC +00:00,
+          endDatetime:   Sun, 03 Dec 2022 02:00:00.000000000 UTC +00:00,
           },
-        img_url: './social.png'
-        organizer_id: 3,
-        ticket_id: 1,    
+        imgUrl: './social.png'
+        organizerId: 3,
+        ticketId: 1,
       },
+
       2: {
-        id: 1,
+        id: 2,
         title: "Brooklyn Bike Tour"
         address: {
           street: "73 W James Street",
-          lat_location: -31.54,
-          lng_location: 45.32
+          latLocation: -31.54,
+          lngLocation: 45.32
           },
         dates: {
-          start_datetime: Sun, 08 Dec 2022 08:00:00.000000000 UTC +00:00,
-          end_datetime:   Sun, 08 Dec 2022 11:00:00.000000000 UTC +00:00,
+          startDatetime: Sun, 08 Dec 2022 08:00:00.000000000 UTC +00:00,
+          endDatetime:   Sun, 08 Dec 2022 11:00:00.000000000 UTC +00:00,
           },
-        img_url: './bikes.png'
-        organizer_id: 2,
-        ticket_id: 2,    
+        imgUrl: './bikes.png'
+        organizerId: 2,
+        ticketId: 2,
       },
+    },
 
-tickets: {
+    tickets: {
       1: {
         id: 1,
-        title: "Salsa Mania Social"
-        address: {
-          street: "211 W 32nd Street",
-          lat_location: -32.54,
-          lng_location: 45.32
-          },
-        dates: {
-          start_datetime: Sat, 02 Dec 2022 20:00:00.000000000 UTC +00:00,
-          end_datetime:   Sun, 03 Dec 2022 02:00:00.000000000 UTC +00:00,
-          },
-        img_url: './social.png'
-        organizer_id: 3,
-        ticket_id: 1,    
+        eventId: 1,
+        attendeeId: [1,2,3],
+        capacity: 150,
+        price: 22.09,
       },
 
-
-
- 
       2: {
         id: 2,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+        eventId: 2,
+        attendeeId: [2,3],
+        capacity: 20,
+        price: 44.07,
+      },
     },
+
     likes: {
-        1: {
-           id: 1, 
-           userId: 2,
-           chirpId: 1
-        }
-    }
+      1: {
+          id: 1,
+          eventId: 1,
+          userId: [1,2],
+      },
+
+      2: {
+          id: 2,
+          eventId: 2,
+          userId: [1,3],
+      },
+    },
+
+    categories: {
+      1: {
+          id: 1,
+          category: 'Dance',
+          eventId: [1],
+      },
+
+      2: {
+          id: 2,
+          category: 'Outdoors',
+          eventId: [2],
+      },
+    },
+
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    shoppingCartModal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    eventForm: ["Must include image", "Invalid dates", "Invalid location"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
