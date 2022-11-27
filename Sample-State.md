@@ -29,12 +29,19 @@
       },
     },
     events: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      1: {
+        id: 1,
+        title: "Salsa Mania Social"
+        address: "211 W 32nd Street",
+        lat_location: -32.54,
+        lng_location: 45.32,
+        start_datetime: Sat, 02 Dec 2022 20:00:00.000000000 UTC +00:00,
+        end_datetime:   Sun, 03 Dec 2022 02:00:00.000000000 UTC +00:00,
+        img_url: 
+        
       },
-      25: {
-        id: 25,
+      2: {
+        id: 2,
         username: "blue_toucan",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
