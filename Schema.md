@@ -34,6 +34,7 @@
 | `lng_location`   | float     | not null                       |
 | `start_datetime` | datetime  | not null                       |
 | `end_datetime`   | datetime  | not null                       |
+| `img_url`        | string    | not null                       |
 | `organizer_id`   | bigint    | not null, foreign key, indexed |
 | `category_id`    | bigint    | not null, foreign key, indexed |
 | `ticket_id`      | bigint    | not null, foreign key          |   
