@@ -1,1 +1,2 @@
-frontend routes
+# Frontend Routes
++ `/`
