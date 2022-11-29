@@ -14,9 +14,9 @@
 + `/users/:userId`
   + `UserShow`
 + `/users/:userId/likes`
-  + `UserLikesShow`
+  + `UserLikesIndex`
 + `/users/:userId/tickets`
-  + `UserTicketsShow`
+  + `UserTicketsIndex`
 
 
 
