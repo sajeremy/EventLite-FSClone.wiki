@@ -1,17 +1,22 @@
 # Frontend Routes
 + `/`
-  + `homepage with index of events`
+  + `Home`
 + `/signin`
-  + `Log In Page`
+  + `SessionForm`
 + `/signup`
-  + `Sign Up Page`
+  + `SessionForm`
 + `/events/create`
-  + `form for creating event`
+  + `EventForm`
 + `/events/:eventId`
-  + `Show Page for event`
+  + `EventShow`
++ `/events/:eventId/edit`
+  + `EventForm`
 + `/users/:userId`
-  + `Show page of user's orders and likes`
-  + `Users will only be able to view their own profile`
+  + `UserShow`
++ `/users/:userId/likes`
+  + `UserLikesShow`
++ `/users/:userId/tickets`
+  + `UserTicketsShow`
 
 
 
