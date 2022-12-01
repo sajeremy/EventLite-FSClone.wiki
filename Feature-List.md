@@ -1,4 +1,4 @@
-### EventLite, an EventBrite clone, is a ticket and event management site that allows users to search and create events.
+EventLite, an EventBrite clone, is a ticket and event management site that allows users to search and create events.
 
 ###  1. Hosting on Render (Due 12/02/2022)
 ###  2. User Authentication & Sign Up (Due 12/04/2022, 2 days)
