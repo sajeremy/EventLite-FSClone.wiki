@@ -10,24 +10,21 @@
 
 ### `users`
 + `POST /api/users` - sign up
-+ `GET /api/users/:userId` - User Profile and links to info
++ `GET /api/users/:user_id` - User Profile and links to info
 
 ### `events`
 + `GET /api/events` - list of events
-+ `GET /api/events/:eventId` - specific event info
++ `GET /api/events/:event_id` - specific event info
 + `POST /api/events` - create event
-+ `PATCH /api/events/:eventId` - update event
-+ `DELETE /api/events/:eventId` - delete event
++ `PATCH /api/events/:event_id` - update event
++ `DELETE /api/events/:event_id` - delete event
 
 ### `tickets`
 + `GET /api/tickets/` - list of tickets for user
-+ `POST /api/tickets/:ticketId` - register ticket for user
-+ `DELETE /api/ticket/:ticketId` - return ticket for user
++ `POST /api/tickets/:ticket_id` - register ticket for user
++ `DELETE /api/ticket/:ticket_id` - return ticket for user
 
-### `likes`
-+ `GET /api/likes` - list of user likes
-+ `POST /api/likes` - add liked event for user
-+ `DELETE /api/likes` - remove liked event for user
+
 
 
 
