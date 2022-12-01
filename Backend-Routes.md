@@ -1,4 +1,6 @@
 # Backend Routes
+## HTML
++ `GET /` - StaticPagesController#root
 
 ## API Endpoints
 
@@ -17,7 +19,7 @@
 + `PATCH /api/events/:eventId` - update event
 + `DELETE /api/events/:eventId` - delete event
 
-### 'tickets'
+### `tickets`
 + `GET /api/tickets/` - list of tickets for user
 + `POST /api/tickets/:ticketId` - register ticket for user
 + `DELETE /api/ticket/:ticketId` - return ticket for user
